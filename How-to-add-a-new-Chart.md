@@ -12,6 +12,7 @@
 └── topojson.js
 ```
 
+main.js
 ```JavaScript
 //# require=d3,topojson
 
@@ -76,6 +77,7 @@ function update(data) {
 
 ```
 
+data.tsv
 ```csv
 Province original	Province	Capital	Area	Population	Density (population/km²)	Shahrestans (counties)	Notes	Map
 Alborz	Alborz	Karaj	5,833 km2 (2,252 sq mi)	2412513	413.6 inhabitants per square kilometre (1,071/sq mi)	4	Until 23 June 2010, Alborz was part of Tehran province.	IranAlborz.png
