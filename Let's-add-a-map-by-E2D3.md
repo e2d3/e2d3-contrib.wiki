@@ -1,3 +1,5 @@
+# Let's add a map by E2D3
+
 ## add a directory at root https://github.com/e2d3/e2d3-contrib
 add a directory for a new chart.
 E2D3 requires 1 directory for 1 chart.
@@ -8,6 +10,10 @@ $ cd sample
 ```
 
 ## add files
+main.js in chart's directories must be called to show charts.
+if you need libraries, you can add the files here like "topojson.js".
+"README.md" and "thumbnail.png" are shown at the index page users to choose charts.
+
 ```
 ├── README.md
 ├── data.tsv
@@ -16,6 +22,9 @@ $ cd sample
 ├── thumbnail.png
 └── topojson.js
 ```
+
+here, I'll show you how to add a choropleth map of Iran by topojson and tsv.
+(this)[https://github.com/nakamods320yen/admin1_topojson/blob/master/ir.topojson] is a topojson file of Iran admin1 (each provinces).
 
 main.js
 ```JavaScript
