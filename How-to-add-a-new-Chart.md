@@ -1,6 +1,11 @@
 ## add a directory at root https://github.com/e2d3/e2d3-contrib
+add a directory for a new chart.
+E2D3 requires 1 directory for 1 chart.
 
-```mkdir sample```
+```
+$ mkdir sample
+$ cd sample
+```
 
 ## add files
 ```
