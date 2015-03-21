@@ -24,7 +24,7 @@ if you need libraries, you can add the files here like "topojson.js".
 ```
 
 here, I'll show you how to add a choropleth map of Iran by topojson and tsv.
-(this)[https://github.com/nakamods320yen/admin1_topojson/blob/master/ir.topojson] is a topojson file of Iran admin1 (each provinces).
+(https://github.com/nakamods320yen/admin1_topojson/blob/master/ir.topojson)[this] is a topojson file of Iran admin1 (each provinces).
 
 main.js
 ```JavaScript
