@@ -3,12 +3,14 @@
 ```mkdir sample```
 
 ## add files
+```
 ├── README.md
 ├── data.tsv
 ├── ir.topojson
 ├── main.js
 ├── thumbnail.png
 └── topojson.js
+```
 
 ```JavaScript
 //# require=d3,topojson
