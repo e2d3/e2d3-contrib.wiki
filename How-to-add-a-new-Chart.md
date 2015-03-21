@@ -10,7 +10,7 @@
 ├── thumbnail.png
 └── topojson.js
 
-```JavaScript
+```main.js
 //# require=d3,topojson
 
 var width = root.clientWidth;
