@@ -1,5 +1,5 @@
 # Let's add a map by E2D3
-
+![Map](https://raw.githubusercontent.com/e2d3/e2d3-contrib/add-iran-map/population-map-iran/thumbnail.png)
 ## add a directory at root https://github.com/e2d3/e2d3-contrib
 add a directory for a new chart.
 E2D3 requires 1 directory for 1 chart.
